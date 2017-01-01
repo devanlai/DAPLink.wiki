@@ -12,6 +12,8 @@ In the future, CMSIS-DAP commands could be proxied through another USB interface
 # Supported Hardware
 The primary development platform is the [ST Nucleo F103RB development board](http://www.st.com/en/evaluation-tools/nucleo-f103rb.html). The DAPLink firmware has been ported to run on the embedded STLink/V2-1 present on all [ST Nucleo](http://www.st.com/en/evaluation-tools/stm32-mcu-nucleo.html) boards.
 
+See [[Installing Firmware]] for flashing instructions.
+
 # Demos
 ## webdfu-util
 https://devanlai.github.io/webdfu/dfu-util/
@@ -21,4 +23,4 @@ A utility similar to [dfu-util](http://dfu-util.sourceforge.net/), but contained
 ## mbed-download
 https://devanlai.github.io/webdfu/mbed-download/
 
-A proof-of-concept that uses the [mbed remote compile API](https://developer.mbed.org/handbook/Compile-API) to build mbed programs and flash with a single button press.
+A proof-of-concept that uses the [mbed remote compile API](https://developer.mbed.org/handbook/Compile-API) to build mbed programs and flash them with a single button press.
