@@ -5,7 +5,7 @@ This repository is a fork of the [mbed DAPLink firmware repository](https://gith
 The firmware has an additional [USB Device Firmware Upgrade](http://www.usb.org/developers/docs/devclass_docs/DFU_1.1.pdf) interface that can be used to flash the target microcontroller instead of the mass-storage drag'n'drop interface.
 
 ## WebUSB
-The firmware reports descriptors for WebUSB support, allowing whitelisted websites to access certain USB interfaces. Currently, the only interface accessible is the new USB DFU interface, which can be used to reprogram the target directly from the browser.
+The firmware reports descriptors for WebUSB support, allowing WebUSB-enabled pages to access the device. Currently, the only interface accessible is the new USB DFU interface, which can be used to reprogram the target directly from the browser.
 
 In the future, CMSIS-DAP commands could be proxied through another USB interface to allow direct SWD debug access from the browser.
 
